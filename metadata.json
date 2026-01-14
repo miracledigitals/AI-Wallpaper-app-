@@ -1,0 +1,5 @@
+{
+  "name": "VibePaper",
+  "description": "Generate unique phone wallpapers based on your current vibe. Describe a mood, a scene, or a color palette, and get four AI-generated variations. View, download, and remix your creations.",
+  "requestFramePermissions": []
+}
